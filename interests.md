@@ -107,6 +107,8 @@ For no particular reason, here is a list of films which I've enjoyed (Chronologi
 
 - One Cut of the Dead (カメラを止めるな!) *2017*
 
+- The Third Murder (三度目の殺人) *2017*
+
 - Cold War (Zimna wojna) *2018*
 
 - Beyond the Infinite Two Minutes (ドロステのはてで僕ら) *2020*
